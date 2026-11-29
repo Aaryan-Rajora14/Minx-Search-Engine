@@ -32,7 +32,3 @@ I want to understand you
 I want to touch your part where hands can't reach. 
 
 ~ Aaryan
-
-What Are you doing 😡
-why are you still holding into it 
-have you forgotten what she said to you what she did.
