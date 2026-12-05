@@ -24,7 +24,7 @@ Maybe because I am not successful and she will never choose a struggling guy.
 
     I will stand by you monke, I love you and I don't need anything from you not even your love.
 
-There's More to say and I will write those feelings here when I remember More 
+There's More to say and I will write those feelings here when I got time. 
 
 I don't want to undress you 
 I want to understand you 
