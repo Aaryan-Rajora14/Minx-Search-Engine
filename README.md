@@ -21,4 +21,4 @@ and update the paths in `static/index.html` if you change the extension.
 - Themes: Salon, Ink, Midnight, Matcha, Rose
 - 100+ results per search (archive + Google-style links + optional live Reddit)
 
-Still Under Development
+Still Under the phase of Development 
