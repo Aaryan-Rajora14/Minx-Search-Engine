@@ -22,3 +22,5 @@ and update the paths in `static/index.html` if you change the extension.
 - 100+ results per search (archive + Google-style links + optional live Reddit)
 
 Still Under the phase of Development 
+
+Date -  Today()
