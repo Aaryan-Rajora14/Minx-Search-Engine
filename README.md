@@ -23,4 +23,4 @@ and update the paths in `static/index.html` if you change the extension.
 
 Still Under the phase of Development 
 
-date
+date - today()
