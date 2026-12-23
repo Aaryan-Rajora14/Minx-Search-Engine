@@ -32,4 +32,6 @@ I want to understand you
 I want to touch your part where hands can't reach. 
 
 I want to understand every fabric of your brain. 
+
+I don't want to fix you, I want to accept you as you are my monke.
 ~ Aaryan
